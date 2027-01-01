@@ -1,0 +1,25 @@
+{
+  "name": "toasty",
+  "version": "1.0.0",
+  "description": "simple toast library without any dependency",
+  "keywords": [
+    "toast",
+    "vanilla",
+    "js"
+  ],
+  "homepage": "https://github.com/Soumik-Maji/toasty-js#readme",
+  "bugs": {
+    "url": "https://github.com/Soumik-Maji/toasty-js/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Soumik-Maji/toasty-js.git"
+  },
+  "license": "GPL-3.0",
+  "author": "Soumik Maji",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
